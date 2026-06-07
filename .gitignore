@@ -1,0 +1,43 @@
+node_modules/
+dist/
+out/
+*.tsbuildinfo
+.vite/
+.turbo/
+.ecosystem-test/
+.next/
+.wrangler/
+test-results/
+playwright-report/
+out-e2e
+.vinext
+
+# Environment + secrets
+.env
+.env.*
+!.env.example
+# wrangler convention for local-only secrets passed to `wrangler dev`
+.dev.vars
+.dev.vars.*
+
+# Logs / coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+reports/
+
+# Worktrees
+.worktrees/
+.claude
+
+# Next.js reference clone (for searching source/tests)
+.nextjs-ref/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/
